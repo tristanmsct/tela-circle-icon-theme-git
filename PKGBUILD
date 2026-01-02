@@ -1,7 +1,7 @@
 # Maintainer: Mark Wagie <mark dot wagie at proton dot me>
 pkgname=tela-circle-icon-theme-git
-pkgver=2025.02.10.r0.g260135f
-pkgrel=1
+pkgver=2025.02.10.r107.gbdb616e
+pkgrel=2
 pkgdesc="A flat colorful design icon theme"
 arch=('any')
 url="https://github.com/vinceliuice/Tela-circle-icon-theme"
@@ -29,9 +29,10 @@ prepare() {
   sed -i '/gtk-update-icon-cache/d' install.sh
 }
 
-
 package() {
   cd Tela-circle-icon-theme
   install -d "$pkgdir/usr/share/icons"
-  ./install.sh -a -d "$pkgdir/usr/share/icons"
+  ./install.sh -c black blue brown green grey orange pink purple red yellow dracula manjaro ubuntu nord -d "$pkgdir/usr/share/icons"
+  rm -rf "$pkgdir"/usr/share/icons/Tela-circle-*-light
+  rm -rf "$pkgdir"/usr/share/icons/Tela-circle-*-dark
 }
