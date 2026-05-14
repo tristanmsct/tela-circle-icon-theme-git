@@ -19,7 +19,7 @@ sha256sums=('SKIP')
 
 pkgver() {
   cd Tela-circle-icon-theme
-  printf "r%s.g%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
+  printf "2025.02.10.r%s.g%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
 }
 
 prepare() {
