@@ -1,10 +1,10 @@
 # Maintainer: Mark Wagie <mark dot wagie at proton dot me>
 pkgname=tela-circle-icon-theme-git
-pkgver=2025.02.10.r107.gbdb616e
-pkgrel=2
+pkgver=r693.g519a4e0
+pkgrel=1
 pkgdesc="A flat colorful design icon theme"
 arch=('any')
-url="https://github.com/vinceliuice/Tela-circle-icon-theme"
+url="https://github.com/tristanmsct/Tela-circle-icon-theme"
 license=('GPL-3.0-or-later')
 depends=(
   'gtk-update-icon-cache'
@@ -14,12 +14,12 @@ makedepends=('git')
 provides=("${pkgname%-git}")
 conflicts=("${pkgname%-git}")
 options=('!strip')
-source=('git+https://github.com/vinceliuice/Tela-circle-icon-theme.git')
+source=('git+https://github.com/tristanmsct/Tela-circle-icon-theme.git')
 sha256sums=('SKIP')
 
 pkgver() {
   cd Tela-circle-icon-theme
-  git describe --long --tags --abbrev=7 | sed 's/\([^-]*-g\)/r\1/;s/-/./g'
+  printf "r%s.g%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
 }
 
 prepare() {
