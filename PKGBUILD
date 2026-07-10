@@ -1,6 +1,6 @@
 # Maintainer: Mark Wagie <mark dot wagie at proton dot me>
 pkgname=tela-circle-icon-theme-git
-pkgver=2026.07.07.r724.g887c2f8
+pkgver=2026.07.07.r725.gf14795f
 pkgrel=1
 pkgdesc="A flat colorful design icon theme"
 arch=('any')
